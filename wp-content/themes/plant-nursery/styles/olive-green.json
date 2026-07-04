@@ -1,0 +1,41 @@
+{
+  "$schema": "https://schemas.wp.org/trunk/theme.json",
+  "title": "Olive Green",
+  "version": 2,
+  "settings": {
+    "color": {
+      "palette": [
+				{
+					"slug": "background",
+					"color": "#556B2F",
+					"name": "Background"
+				},
+				{
+					"slug": "extra-primary",
+					"color": "#556B2F",
+					"name": "Extra Primary"
+				},
+				{
+					"slug": "extra-tertiary",
+					"color": "#d9ef82",
+					"name": "Extra Tertiary"
+				},
+				{
+					"slug": "primary",
+					"color": "#1e1e1e",
+					"name": "Primary"
+				},
+				{
+					"slug": "foreground",
+					"color": "#ffffff",
+					"name": "Foreground"
+				},
+				{
+					"slug": "secondary",
+					"color": "#181818",
+					"name": "Secondary"
+				}				
+			]
+    }
+  }
+}
